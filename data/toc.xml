@@ -119,10 +119,6 @@
 <link>http://www.gesetze-im-internet.de/lag_ndg_11/xml.zip</link>
 </item>
 <item>
-<title>Elfte Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung über Emissionserklärungen)</title>
-<link>http://www.gesetze-im-internet.de/bimschv_11_2004/xml.zip</link>
-</item>
-<item>
 <title>Elfte Verordnung zum Produktsicherheitsgesetz 1</title>
 <link>http://www.gesetze-im-internet.de/gsgv_11_2016/xml.zip</link>
 </item>
@@ -472,7 +468,7 @@
 </item>
 <item>
 <title>Vierte Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes</title>
-<link>http://www.gesetze-im-internet.de/bimschv_4_2013/xml.zip</link>
+<link>http://www.gesetze-im-internet.de/bimschv_4_2026/xml.zip</link>
 </item>
 <item>
 <title>Vierte Durchführungsverordnung zur Betriebsordnung für Luftfahrtgerät (Ausrüstung und Betrieb von Heißluftballonen und Heißluft-Luftschiffen)</title>
@@ -779,7 +775,7 @@
 <link>http://www.gesetze-im-internet.de/abwutechausbv/xml.zip</link>
 </item>
 <item>
-<title>Verordnung über Anforderungen an das Einleiten von Abwasser in Gewässer</title>
+<title>Verordnung über Anforderungen an das Einleiten von Abwasser</title>
 <link>http://www.gesetze-im-internet.de/abwv/xml.zip</link>
 </item>
 <item>
@@ -2357,6 +2353,10 @@
 <item>
 <title>Verordnung über die örtliche Zuständigkeit für Ausbildungsförderung im Ausland</title>
 <link>http://www.gesetze-im-internet.de/baf_gzustv_2004/xml.zip</link>
+</item>
+<item>
+<title>Bekanntmachung des Freibetrags für Auszubildende nach § 23 Absatz 1 Satz 1 Nummer 1 des Bundesausbildungsförderungsgesetzes</title>
+<link>http://www.gesetze-im-internet.de/baf_g_23abs1s1nr1fbbek/xml.zip</link>
 </item>
 <item>
 <title>Gesetz über Maßnahmen zur Aufrechterhaltung des Betriebs von Bahnunternehmen des öffentlichen Verkehrs</title>
@@ -11007,10 +11007,6 @@
 <link>http://www.gesetze-im-internet.de/immobkfmausbv/xml.zip</link>
 </item>
 <item>
-<title>Verordnung über die Anforderungen an die Sachkunde der mit der Vergabe von Immobiliar-Verbraucherdarlehen befassten internen und externen Mitarbeiter</title>
-<link>http://www.gesetze-im-internet.de/immodarlsachkv/xml.zip</link>
-</item>
-<item>
 <title>Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Immobilienfachwirt/Geprüfte Immobilienfachwirtin</title>
 <link>http://www.gesetze-im-internet.de/immofachwprv/xml.zip</link>
 </item>
@@ -18096,7 +18092,7 @@
 </item>
 <item>
 <title>Verordnung über Rohrfernleitungsanlagen</title>
-<link>http://www.gesetze-im-internet.de/rohrfltgv/xml.zip</link>
+<link>http://www.gesetze-im-internet.de/rohrfltgv_2026/xml.zip</link>
 </item>
 <item>
 <title>Verordnung über die Berufsausbildung zum Umwelttechnologen für Rohrleitungsnetze und Industrieanlagen und zur Umwelttechnologin für Rohrleitungsnetze und Industrieanlagen *</title>
@@ -20500,7 +20496,7 @@
 </item>
 <item>
 <title>Verordnung zur Feststellung der Behörden des Bundes mit Aufgaben von vergleichbarer Sicherheitsempfindlichkeit wie die der Nachrichtendienste des Bundes und zur Feststellung der öffentlichen Stellen des Bundes und der nichtöffentlichen Stellen mit lebens- oder verteidigungswichtigen Einrichtungen</title>
-<link>http://www.gesetze-im-internet.de/s_fv_2023/xml.zip</link>
+<link>http://www.gesetze-im-internet.de/s_fv_2026/xml.zip</link>
 </item>
 <item>
 <title>Gesetz über die Voraussetzungen und das Verfahren von Sicherheitsüberprüfungen des Bundes und den Schutz von Verschlusssachen</title>
@@ -21539,6 +21535,10 @@
 <link>http://www.gesetze-im-internet.de/ukv_2005/xml.zip</link>
 </item>
 <item>
+<title>Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes, des Wasserhaushaltsgesetzes, des Kreislaufwirtschaftsgesetzes und des Bundesberggesetzes</title>
+<link>http://www.gesetze-im-internet.de/ums-vo/xml.zip</link>
+</item>
+<item>
 <title>Verordnung über die Umstellungsrechnung der Bausparkassen aus Anlaß der Neuordnung des Geldwesens</title>
 <link>http://www.gesetze-im-internet.de/umstbausparkv/xml.zip</link>
 </item>
@@ -21929,6 +21929,10 @@
 <item>
 <title>Gesetz über die Vergütung von Vormündern und Betreuern</title>
 <link>http://www.gesetze-im-internet.de/vbvg_2023/xml.zip</link>
+</item>
+<item>
+<title>Verordnung über die Anforderungen an die Sachkunde der mit der Vergabe von Verbraucherdarlehen befassten internen und externen Mitarbeiter</title>
+<link>http://www.gesetze-im-internet.de/immodarlsachkv/xml.zip</link>
 </item>
 <item>
 <title>Vertrauensdienstegesetz</title>
