@@ -1,9 +1,12 @@
-FROM python:3.7-bullseye
+FROM python:3.13-trixie
 
 RUN apt-get update && apt-get -y install cron
 
-COPY requirements.txt requirements.txt
-RUN pip install -r requirements.txt
+COPY --from=ghcr.io/astral-sh/uv:0.11.16 /uv /usr/local/bin/uv
+ENV UV_PROJECT_ENVIRONMENT=/opt/venv
+ENV PATH="/opt/venv/bin:${PATH}"
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-dev --no-install-project --no-python-downloads
 
 ADD docker/ssh /root/.ssh/
 ADD scrape.py scrape.py
